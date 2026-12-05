@@ -1,4 +1,6 @@
-# dsh-theme-cyberpunk2077 — NIGHT CITY EDITION
+# dsh-theme-cyberpunk2077 — NIGHT CITY EDITION（本地定制版）
+
+> 本仓库是个人改造版，原项目：[Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077)（MIT）。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![npm](https://img.shields.io/npm/v/dsh-theme-cyberpunk2077?color=FCE300&label=npm&logo=npm&logoColor=black)](https://www.npmjs.com/package/dsh-theme-cyberpunk2077)
@@ -18,8 +20,17 @@ Cyberpunk 2077（夜之城）风格的 DSH Web UI 主题。纯浏览器客户端
 
 ## ⚡ 快速上手
 
+> **这份是本地定制版**（`dsh-theme-cyberpunk2077-custom` 0.2.0），由 `dsh-theme-cyberpunk2077` 0.1.4 改造而来，不跟上游同步。
+> 它以 `link:` 方式装进 profile，源码就在本仓库里 —— 改本仓库即生效，插件市场不会用线上版本覆盖它。
+>
+> ```bash
+> dsh plugin --profile desktop add "D:\My AI\dsh-theme-cyberpunk2077-custom"
+> ```
+>
+> 想跟进上游：`git remote add upstream https://github.com/Tommy00748/dsh-theme-cyberpunk2077.git`，再手动挑选合并。
+
 ```bash
-dsh plugin --profile web add dsh-theme-cyberpunk2077
+dsh plugin --profile web add dsh-theme-cyberpunk2077-custom
 ```
 
 然后把主题行挂进 profile 补丁层（`~/.dsh/profiles/web/cordis.patch.yml`）：
@@ -27,7 +38,7 @@ dsh plugin --profile web add dsh-theme-cyberpunk2077
 ```yaml
 - insert:
     - id: ui-theme-cyberpunk
-      name: 'dsh-theme-cyberpunk2077'
+      name: 'dsh-theme-cyberpunk2077-custom'
 ```
 
 重启 `dsh web`，NIGHT CITY 开机转场之后，欢迎来到 2077。
