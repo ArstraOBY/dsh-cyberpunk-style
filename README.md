@@ -58,8 +58,9 @@ dsh plugin --profile web add dsh-cyberpunk-style
 - **读数牌可定制（三块分别设置）**：每块都有独立的总开关、4 种皮肤（经典 CYBER / 极简 MINIMAL / 全息 HOLO / 霓虹 NEON）、3 种显示内容（双语 / 纯数字 / 数字+倍率）、尺寸 70%–160%、不透明度 30%–100%、停留时长 1–8 秒，以及 ±40% 的水平/垂直偏移。两块折叠收起，标题栏直接显示当前皮肤、尺寸与时长
 - **即时生效**：开关与滑杆直接改写 `body.cp-off-*` 类、根节点缩放变量与实时子系统，不刷新、不重载；配置存 `localStorage` 的 `cp2077-cfg`
 - **系统集成（宿主端执行，不在 localStorage 里）**：
-  - **开机自动启动 DSH**：在 Windows 启动文件夹里放一个指向 `DeepSeek Harness.exe` 的快捷方式，登录后自动拉起；关掉就把快捷方式删掉。开关状态读的是磁盘上那个快捷方式在不在，所以手动删掉也会显示成关。
-  - **启动后窗口最大化**：每次 DSH 启动后调用一次 PowerShell helper（写在本插件的配置目录里），等主窗口**可见**之后再调 `ShowWindow(SW_MAXIMIZE)`；调用完还会盯 6 秒，窗口若被应用重新显示成普通大小就再最大化一次。DSH 自己没有这个能力（`main.js` 里既没有 `setLoginItemSettings` 也没有 `maximize()`，渲染进程还是 sandbox），所以由插件的宿主半边代劳。面板里的 **立即最大化窗口** 按钮可以当场验证，右侧会把 helper 最近几行日志读回来。
+  - **开机自动启动 DSH**：在 Windows 启动文件夹里放一个指向 `DeepSeek Harness.exe` 的快捷方式，登录后自动拉起；关掉就把快捷方式删掉。开关状态读的是磁盘上那个快捷方式在不在，所以手动删掉也会显示成关。找不到桌面版可执行文件时会直接拒绝写入，不会留下一个指向 `node.exe` 的坏快捷方式。
+  - **启动后窗口最大化**：每次 DSH 启动后调用一次 PowerShell helper（`assets/maximize-window.ps1`，随插件一起分发，不在用户目录里生成脚本），等主窗口**可见**之后再调 `ShowWindow(SW_MAXIMIZE)`；调用完还会盯 6 秒，窗口若被应用重新显示成普通大小就再最大化一次。DSH 自己没有这个能力（`main.js` 里既没有 `setLoginItemSettings` 也没有 `maximize()`，渲染进程还是 sandbox），所以由插件的宿主半边代劳。面板里的 **立即最大化窗口** 按钮可以当场验证，右侧会把 helper 最近几行日志读回来。
+  - 状态写在 `%DSH_HOME%\cyberpunk2077\system.json`（每个用户各自一份），helper 日志在同目录的 `maximize.log`。两个功能**只在 Windows 桌面版可用**；Web 版和 macOS/Linux 上开关是禁用态，面板会说明原因。
   - 两个开关都只在这种条件下可用：Windows 桌面版、宿主端路由已就绪（首次启用插件后重启一次 DSH）。不满足时面板会直接写明原因，不会假装成功。
 - **分组可折叠**，每行都写着这个开关具体关掉什么、可能有什么副作用
 
