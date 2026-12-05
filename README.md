@@ -2,6 +2,8 @@
 
 > 本仓库是个人改造版，原项目：[Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077)（MIT）。
 
+> 🫡 先说谢谢：[Tommy00748](https://github.com/Tommy00748) 的 [dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) 是这一切的起点——夜之城是他先点亮，之后才有这条支线剧情。
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > 欢迎来到夜之城。你的 DeepSeek Harness 已经被改装过了。
@@ -123,3 +125,10 @@ MIT，见 [LICENSE](LICENSE)。
 本插件是 [Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) 的衍生版本：原作的配色、字体、扫描线、Kiroshi、HUD 与音效保留，新增了设置控制台、局部缩放、读数牌、消息贴底与 Windows 系统集成；0.2.1 移除了原作的 `relic` / `johnny` 输入彩蛋（与消息冲突，且依赖输入框文本判断，容易误触）。按 MIT 要求，原作者的版权声明保留在 `LICENSE` 里。
 
 > 与上游插件同名同源，**不要两个一起装**——它们会抢先注册各自的样式与主题。
+
+## 🙏 致谢
+
+感谢 [Tommy00748](https://github.com/Tommy00748) 把这座城开源出来。给的不只是代码，还有那套「就该长这样」的直觉——黄与青的分寸、扫描线的密度 1px/3px、按钮切几个角、提示音该短到什么程度。这个本地版能一路改到现在，是因为起点足够好。
+
+用得开心的话，去原项目点个 star。
+
