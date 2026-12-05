@@ -124,6 +124,8 @@ MIT，见 [LICENSE](LICENSE)。
 
 本插件是 [Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) 的衍生版本：原作的配色、字体、扫描线、Kiroshi、HUD 与音效保留，新增了设置控制台、局部缩放、读数牌、消息贴底与 Windows 系统集成；0.2.1 移除了原作的 `relic` / `johnny` 输入彩蛋（与消息冲突，且依赖输入框文本判断，容易误触）。按 MIT 要求，原作者的版权声明保留在 `LICENSE` 里。
 
+> ℹ️ 原仓库没有随代码附 `LICENSE` 文件，MIT 授权是通过 `package.json` 的 `license` 字段（以及已发布的 npm 包）声明的。`LICENSE` 里复述了标准的 MIT 全文，版权人写的是原作者 Tommy00748。
+
 > 与上游插件同名同源，**不要两个一起装**——它们会抢先注册各自的样式与主题。
 
 ## 🙏 致谢

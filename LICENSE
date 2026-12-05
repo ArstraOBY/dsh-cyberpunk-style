@@ -7,6 +7,12 @@ Copyright (c) 2025 neko9 — modifications: dsh-cyberpunk-style
   (renamed package, settings console with per-effect switches, local zoom for
   the shells, readout badges, message auto-pin, Windows integration)
 
+Note on the original grant: the upstream repository ships no LICENSE file.
+Its MIT terms are declared through the `license` field of its package.json
+(and the README badge), and the published npm package carries the same
+declaration. The standard MIT text below is reproduced for that grant, with
+Tommy00748 named as the copyright holder of the original work.
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
