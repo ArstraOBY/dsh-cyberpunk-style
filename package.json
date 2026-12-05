@@ -1,5 +1,5 @@
 {
-  "name": "dsh-theme-cyberpunk2077-custom",
+  "name": "dsh-cyberpunk-style",
   "version": "0.2.0",
   "description": "Cyberpunk 2077 / Night City theme for the DeepSeek Harness Web UI — NC yellow × neon cyan identity, CRT scanlines, Kiroshi hover lock-on, combat-state HUD, synthesized typewriter & message SFX, boot glitch, Relic interference, slang chips, and hidden easter eggs (try sending: relic / johnny).",
   "type": "module",

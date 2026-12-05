@@ -1,10 +1,8 @@
-# dsh-theme-cyberpunk2077 — NIGHT CITY EDITION（本地定制版）
+# dsh-cyberpunk-style — NIGHT CITY EDITION（本地定制版）
 
 > 本仓库是个人改造版，原项目：[Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077)（MIT）。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![npm](https://img.shields.io/npm/v/dsh-theme-cyberpunk2077?color=FCE300&label=npm&logo=npm&logoColor=black)](https://www.npmjs.com/package/dsh-theme-cyberpunk2077)
-[![⭐ DSH 插件市场](https://img.shields.io/static/v1?label=%E2%AD%90%20DSH&message=%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA&color=7C3AED&style=flat-square)](https://dshfind.com/zh/plugins/Tommy00748/dsh-theme-cyberpunk2077)
 
 > 欢迎来到夜之城。你的 DeepSeek Harness 已经被改装过了。
 
@@ -20,17 +18,17 @@ Cyberpunk 2077（夜之城）风格的 DSH Web UI 主题。纯浏览器客户端
 
 ## ⚡ 快速上手
 
-> **这份是本地定制版**（`dsh-theme-cyberpunk2077-custom` 0.2.0），由 `dsh-theme-cyberpunk2077` 0.1.4 改造而来，不跟上游同步。
+> **这份是本地定制版**（`dsh-cyberpunk-style` 0.2.0），由 `dsh-theme-cyberpunk2077` 0.1.4 改造而来，不跟上游同步。
 > 它以 `link:` 方式装进 profile，源码就在本仓库里 —— 改本仓库即生效，插件市场不会用线上版本覆盖它。
 >
 > ```bash
-> dsh plugin --profile desktop add "D:\My AI\dsh-theme-cyberpunk2077-custom"
+> dsh plugin --profile desktop add "D:\My AI\dsh-cyberpunk-style"
 > ```
 >
 > 想跟进上游：`git remote add upstream https://github.com/Tommy00748/dsh-theme-cyberpunk2077.git`，再手动挑选合并。
 
 ```bash
-dsh plugin --profile web add dsh-theme-cyberpunk2077-custom
+dsh plugin --profile web add dsh-cyberpunk-style
 ```
 
 然后把主题行挂进 profile 补丁层（`~/.dsh/profiles/web/cordis.patch.yml`）：
@@ -38,12 +36,12 @@ dsh plugin --profile web add dsh-theme-cyberpunk2077-custom
 ```yaml
 - insert:
     - id: ui-theme-cyberpunk
-      name: 'dsh-theme-cyberpunk2077-custom'
+      name: 'dsh-cyberpunk-style'
 ```
 
 重启 `dsh web`，NIGHT CITY 开机转场之后，欢迎来到 2077。
 
-> 💡 **装不上 / 启动崩溃？** 确认装的是 **≥ 0.1.4**（`npm view dsh-theme-cyberpunk2077 version`）。0.1.3 及更早版本发布时漏打了 `cordis.patch.yml`，安装后会因找不到补丁文件启动失败——升级到 0.1.4 即可。
+> 💡 **装不上 / 启动崩溃？** 先确认本目录里的 `cordis.patch.yml` 还在——缺少这个文件时，行 `name` 解析不到插件，启动会失败。
 
 > 想微调？设置 → **赛博朋克主题**，所有开关都在那一页。
 
