@@ -13,6 +13,7 @@
     "lib",
     "README.md",
     "assets",
+    "LICENSE",
     "cordis.patch.yml"
   ],
   "keywords": [
