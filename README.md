@@ -47,6 +47,22 @@ dsh plugin --profile web add dsh-cyberpunk-style
 
 > 想微调？设置 → **赛博朋克主题**，所有开关都在那一页。
 
+## 🤝 搭配推荐
+
+这套皮肤只管「前景」——配色语法、扫描线、切角、HUD 与音效。底图和侧栏能力交给同生态的插件，组合起来才是完整的夜之城：
+
+- **强烈推荐 · `dsh-better-sidebar`** —— 侧栏长出文件树、编辑器与任务面板。本主题的侧栏细节（金色分隔线、Kiroshi 悬停、稀有度配色）和「左侧边栏缩放」正好落在它新增的面板上，4K 屏上尤其能感觉到区别。
+- **强烈推荐 · `dsh-plugin-wallpaper-engine`** —— 动态壁纸 + 液态玻璃。主题从 0.2.0 起不再覆盖 `--dsw-*` 配色令牌，底色完全交给宿主和壁纸插件：于是「边缘行者」在背景里跑，扫描线与切角浮在前景，两边不会互相抢位置。
+- **可选 · `dsh-boot-suite`** —— 开场视频与启动转场。注意它和本主题的开机转场（CRT 开机线 → NIGHT CITY）会先后播两段；只想留一段的话，把设置里「动效与标签页 → 开机转场」关掉就好。
+
+```bash
+dsh plugin --profile web add dsh-better-sidebar
+dsh plugin --profile web add dsh-plugin-wallpaper-engine
+dsh plugin --profile web add dsh-boot-suite   # 可选
+```
+
+> 这三个都能在 DSH 插件市场搜到。主题本身不强依赖任何一个，单独装也完整。
+
 ## 🎛️ 设置：赛博朋克主题 控制台
 
 **设置 → 赛博朋克主题** 是本主题的完整控制台，赛博朋克风格的排版：黄色标题辉光、切角面板、青色分组标号、跑道式拨杆开关。
