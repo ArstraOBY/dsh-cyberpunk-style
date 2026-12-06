@@ -24,7 +24,7 @@ Cyberpunk 2077（夜之城）风格的 DSH Web UI 主题。纯浏览器客户端
 > 它以 `link:` 方式装进 profile，源码就在本仓库里 —— 改本仓库即生效，插件市场不会用线上版本覆盖它。
 >
 > ```bash
-> dsh plugin --profile desktop add "D:\My AI\dsh-cyberpunk-style"
+> dsh plugin --profile desktop add "D:\My AI\Plugin\dsh-cyberpunk-style"
 > ```
 >
 > 想跟进上游：`git remote add upstream https://github.com/Tommy00748/dsh-theme-cyberpunk2077.git`，再手动挑选合并。
